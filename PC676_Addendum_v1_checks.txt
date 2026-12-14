@@ -1,0 +1,14 @@
+PASS  Primitive scores, original (25)-(26), four negative controls
+PASS  Signed, spectral and lag identities, both original g bounds
+PASS  Geometry, Gibbs mass, smoothing, old transfer and new ramp margins
+PASS  A8 and Holder margins at worst envelope
+Exact rational lower estimate 584199697847/23937500000000
+Lower estimate at worst envelope, rounded 0.024405209309535248042
+Margin over 0.0244, rounded 0.0000052093095352480417755
+Row 1 rational estimate rounded 8.2416298947386188272E-11 > threshold 7E-11
+Row 2 rational estimate rounded 2.1098572530862895448E-8 > threshold 2.1E-8
+Row 3 rational estimate rounded 0.0000020254629629629616609 > threshold 0.000002025
+Row 4 rational estimate rounded 0.0012703703703703703704 > threshold 0.00127
+Row 5 rational estimate rounded 0.0057166666666666666667 > threshold 0.00571
+Row 6 rational estimate rounded 0.024405209365535248042 > threshold 0.0244
+PASS  All six comparisons. These are conditional mathematical subchecks.
