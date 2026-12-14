@@ -1,0 +1,76 @@
+PC-676   /   14 December 2026
+3.12.14 (Python)   /   Mathematical arguments require separate review.
+
+$ python -B check_results.py
+I. Analytic translating trap on the line
+rational checks passed, exit < 2.89582e-23, p/q > 1.9
+binary work >= 81/5776 = 0.0140235457064, ramp <= 1/100
+199 nonzero phase shifts passed
+
+II. Finite costs on all finite protocols
+262,143 unit edges validated on 18 cubes, all paths vertex-simple
+180 oscillator words, forward mean vs hold-pair integration, max scaled difference 3.362E-64
+signed inequality covers 16,983,563,041 increment tuples, 36,031 terminal states
+252 signed integral tests with arbitrary returns and exterior holds
+Denominators for the plane, smooth line and analytic line 353894400 1698693120 13589544960
+Analytic trap at H=10^17, conservative lower bound 7.3585981203e-11, ramp upper bound 3e-15
+All finite-cost scale inequalities passed
+
+III. Infinite switching
+illustration only, V=10^0, length=10^-3, sufficient scale n=13 for the two displayed comparisons
+illustration only, V=10^12, length=10^-9, sufficient scale n=22 for the two displayed comparisons
+illustration only, V=10^80, length=10^-80, sufficient scale n=154 for the two displayed comparisons
+Affirmative-drive allowances <= 2.40968030922e+15, guarded by 10^16
+All prefix patterns to depth six passed, including codes missing every later marker
+100 binary harmonic identities passed
+
+IV. Smooth-arc search
+Unit harmonic benchmark: 3,721 feasible lines, unique grid minimizer 1/3 to 2/3, W=1/3
+gamma 1/2, softened work ~ 0.159911170741, true work 1/3 in enclosure
+gamma 1/4, softened work ~ 0.242347748746, true work 1/3 in enclosure
+gamma 1/16, softened work ~ 0.309468013767, true work 1/3 in enclosure
+gamma 1/256, softened work ~ 0.331816021281, true work 1/3 in enclosure
+gamma 1/4096, softened work ~ 0.333238396747, true work 1/3 in enclosure
+
+Uniform meshes of the fixed analytic family, certified arithmetic conditional on the analytic inequalities
+2^ 0 holds, lower bound 0.000000075352044
+2^ 6 holds, lower bound 0.000000150704089
+2^12 holds, lower bound 0.000000301408179
+2^18 holds, lower bound 0.000000602816358
+2^24 holds, lower bound 0.000001205632716
+2^30 holds, lower bound 0.000002411265432
+2^36 holds, lower bound 0.000004822530864
+2^42 holds, lower bound 0.000009645061728
+2^48 holds, lower bound 0.000019290123456
+2^54 holds, lower bound 0.000038580246913
+2^60 holds, lower bound 0.000077160493827
+2^66 holds, lower bound 0.000154320987654
+
+PASS. Finite tests and arithmetic only. No stochastic proof, asymptotic result or priority claim has been verified by this script.
+
+$ python -B check_matching.py
+Modified family: floor > 4.78309e-44, ramp ceiling <= 1.86692e-58
+Original family: positive all-measurable lower bound at H=10^17 is 6.51041667e-22
+Chords: 14,640 stress cases through level 96. Observed normalized range 0.24099384 to 0.50762592
+Projection inequality: 160 finite exact-rational analogues passed
+Increment estimates: 8,000 finite scaling and splitting tests passed
+PASS. These checks do not execute the global search or certify the continuum lemmas.
+
+$ python -B enclose_optimum.py
+arc_length_squared in [0.0570074704024088602717998, 0.0570074704024088602718000]
+three_H_times_work in [0.0570074704024088586, 0.0570074704024088603]
+work_times_1e62 in [1.18252786422135725, 1.18252786422135729]
+linear_work_times_1e62 in [1.19958406817264167, 1.19958406817264168]
+percent_savings in [1.42184315412479, 1.42184315412480]
+relative_width in [0.0000000000000000000, 0.0000000000000000298]
+PASS. The rational calculation checks the final bounds, not the stochastic reductions.
+
+$ python -B direct_check.py
+trapezoid nodes   64, S^2 = 0.0570074704024088602717998965217417070615881
+trapezoid nodes  128, S^2 = 0.0570074704024088602717998965217417070615881
+trapezoid nodes  256, S^2 = 0.0570074704024088602717998965217417070615881
+trapezoid nodes  512, S^2 = 0.0570074704024088602717998965217417070615881
+trapezoid nodes 1024, S^2 = 0.0570074704024088602717998965217417070615881
+trapezoid nodes 2048, S^2 = 0.0570074704024088602717998965217417070615881
+ideal central estimate, S^2/(3 H) = 1.1825278642213572848462139949004E-62
+Numerical cross-check passed. The directed enclosure is in enclose_optimum.py.
